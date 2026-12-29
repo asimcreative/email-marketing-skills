@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sending Platform Migration: free agent skill | Email Marketing Skills</title>
+<meta name="description" content="Plans a move from one email marketing platform to another without losing subscribers, consent history, suppressions, automations or sender reputation, with a...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/email-marketing-skills/skill/sending-platform-migration/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Email Marketing Skills">
+<meta property="og:title" content="Sending Platform Migration: free agent skill | Email Marketing Skills">
+<meta property="og:description" content="Plans a move from one email marketing platform to another without losing subscribers, consent history, suppressions, automations or sender reputation, with a field map, a cut-over order,...">
+<meta property="og:url" content="https://asimcreative.github.io/email-marketing-skills/skill/sending-platform-migration/">
+<meta property="og:image" content="https://asimcreative.github.io/email-marketing-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Email Marketing Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/email-marketing-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4a5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/email-marketing-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Sending Platform Migration","name":"Sending Platform Migration","description":"Plans a move from one email marketing platform to another without losing subscribers, consent history, suppressions, automations or sender reputation, with a field map, a cut-over order, authentication on the new platform and a gradual warm-up. Use when someone says \"switching email platforms\", \"migrate my list\", \"move subscribers to a new email tool\", \"export from one ESP and import to another\", \"new sending domain warm-up\", or worries about deliverability after changing providers.","url":"https://asimcreative.github.io/email-marketing-skills/skill/sending-platform-migration/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"sending platform migration, email-marketing, newsletter, email-deliverability, welcome-email, email-automation","isPartOf":{"@type":"CreativeWork","name":"Email Marketing Skills","url":"https://asimcreative.github.io/email-marketing-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/email-marketing-skills/skill/sending-platform-migration/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Email Marketing Skills","item":"https://asimcreative.github.io/email-marketing-skills/"},{"@type":"ListItem","position":2,"name":"Sending Platform Migration","item":"https://asimcreative.github.io/email-marketing-skills/skill/sending-platform-migration/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Email Marketing Skills</a> / Sending Platform Migration</nav>
+<h1>Sending Platform Migration</h1>
+<p>Plans a move from one email marketing platform to another without losing subscribers, consent history, suppressions, automations or sender reputation, with a field map, a cut-over order, authentication on the new platform and a gradual warm-up. Use when someone says &quot;switching email platforms&quot;, &quot;migrate my list&quot;, &quot;move subscribers to a new email tool&quot;, &quot;export from one ESP and import to another&quot;, &quot;new sending domain warm-up&quot;, or worries about deliverability after changing providers.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/email-marketing-skills/blob/main/skills/sending-platform-migration/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills explain process, not law. Rules on email consent, anti-spam and personal data differ by country and change over time; check the official guidance where you and your subscribers are, and confirm anything uncertain with a qualified lawyer.</p>
+<div class="layout">
+<article class="skill">
+<p>Changing email platforms looks like an export and an import. The real risks are quieter: unsubscribed people imported back as active, automations that silently stop, forms still posting to the old account, and a sudden full-volume send from a platform the mailbox providers have never seen the user send from. This skill plans the move as a project with a checklist and a rollback. The agent plans, maps and checks. Exports, imports, DNS edits, form changes and the first sends happen only with the user's approval at each step.</p>
+<h2 id="inventory-the-old-platform">Inventory the old platform</h2>
+<p>List everything that lives there, not only contacts:</p>
+<ul><li><strong>Contacts:</strong> all statuses (subscribed, unsubscribed, bounced, complained, cleaned, pending confirmation).</li><li><strong>Fields and tags:</strong> names, types, how many contacts have each.</li><li><strong>Consent data:</strong> signup date, source, IP or confirmation timestamp, the form wording if stored.</li><li><strong>Segments:</strong> rules written out, since they rarely export.</li><li><strong>Automations:</strong> welcome sequence, abandoned cart, birthday, re-engagement, transactional triggers. Copy every email's content, timing and conditions.</li><li><strong>Forms and landing pages:</strong> where each is embedded on the site.</li><li><strong>Integrations:</strong> store, CRM, webinar tool, payment system, zaps or webhooks.</li><li><strong>Templates and assets:</strong> images hosted by the old platform may disappear when the account closes, breaking old emails and archive pages.</li><li><strong>Reporting history:</strong> export campaign results the user wants to keep.</li></ul>
+<h2 id="map-fields-before-importing">Map fields before importing</h2>
+<pre><code class="language-text">Old field            New field          Notes
+EMAIL                email              key
+FNAME                first_name
+SIGNUP_SOURCE        source             values renamed: &quot;popup-2023&quot; -&gt; &quot;popup&quot;
+OPTIN_TIME           consent_date       keep original date, not import date
+MEMBER_RATING        (drop)             old platform's own score, not portable
+tag: customer        tag: customer
+tag: Customer        tag: customer      merge duplicates</code></pre>
+<ul><li>Keep original consent dates. An import date is not proof of consent.</li><li>Clean duplicate tags and empty fields now; migration is the cheapest moment.</li><li>Decide what not to bring: contacts the user has already decided to sunset can stay behind as a suppression list.</li></ul>
+<h2 id="protect-suppressions-first">Protect suppressions first</h2>
+<p>Import unsubscribed, bounced and complained addresses to the new platform's suppression list <strong>before</strong> importing active contacts. Then any later import that contains those addresses will not reactivate them. Check this with a test: import a small file containing one known unsubscribed address and confirm it stays suppressed.</p>
+<h2 id="order-of-cut-over">Order of cut-over</h2>
+<ol><li>Set up the new account, sending domain and authentication (SPF, DKIM, DMARC alignment). See sender-authentication-setup.</li><li>Import suppressions, then active contacts, then rebuild segments.</li><li>Rebuild automations, but keep them off. Test each with a test contact.</li><li>Point forms and integrations to the new platform. Run a test signup through each form.</li><li>Pause automations on the old platform the moment the new ones go live, so nobody gets two welcome emails.</li><li>Keep the old account readable for a while (for consent records and reports) if the cost allows, and export everything before closing it.</li></ol>
+<h2 id="warm-up-on-the-new-platform">Warm-up on the new platform</h2>
+<p>If the new platform uses a new sending IP, a new domain or subdomain, or the user changes their From domain, mailbox providers will be cautious. Even with the same domain, a sharp change in the sending infrastructure can be noticed.</p>
+<ul><li>Start with the most engaged subscribers (recent clickers and buyers).</li><li>Send smaller batches first and increase gradually over the first weeks, watching bounces and complaints after each send.</li><li>Do not start with a big promotion to the full list.</li><li>If the platform offers a shared IP pool, a warm-up plan or guidance, follow theirs; their pools behave differently from a dedicated IP.</li></ul>
+<p>The schedule depends on list size, engagement and the platform. Agree on one with the user and adjust after each send instead of following a fixed table.</p>
+<h2 id="verification-checklist">Verification checklist</h2>
+<ul><li>&#9744; Contact counts per status match between old export and new import (with the planned exclusions explained).</li><li>&#9744; A known unsubscribed address cannot be mailed in the new platform.</li><li>&#9744; Every form creates a contact with the right tags and consent data.</li><li>&#9744; Every automation triggers once, for a test contact, with correct links.</li><li>&#9744; Old automations are paused.</li><li>&#9744; Authentication passes in real message headers from the new platform.</li><li>&#9744; Images in templates are hosted in a place that will not disappear.</li><li>&#9744; First sends show normal bounce and complaint rates.</li></ul>
+<h2 id="rollback">Rollback</h2>
+<p>Before cut-over, write down how to switch forms and integrations back, and keep the old account active until the new one has run cleanly for a few sends. Present the whole plan and get the user's OK before the first export, again before the first import, and again before the first send.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/email-marketing-skills --skill sending-platform-migration</code></pre><p>Or copy the <code>skills/sending-platform-migration</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#inventory-the-old-platform">Inventory the old platform</a></li><li><a href="#map-fields-before-importing">Map fields before importing</a></li><li><a href="#protect-suppressions-first">Protect suppressions first</a></li><li><a href="#order-of-cut-over">Order of cut-over</a></li><li><a href="#warm-up-on-the-new-platform">Warm-up on the new platform</a></li><li><a href="#verification-checklist">Verification checklist</a></li><li><a href="#rollback">Rollback</a></li></ul></div>
+<div class="box"><h2>More Email Marketing Skills</h2><ul><li><a href="../abandoned-cart-flow/">Abandoned Cart Flow</a></li><li><a href="../campaign-performance-report/">Campaign Performance Report</a></li><li><a href="../deliverability-troubleshooter/">Deliverability Troubleshooter</a></li><li><a href="../email-ab-test-plan/">Email A/B Test Plan</a></li><li><a href="../email-consent-compliance-check/">Email Consent and Compliance Check</a></li><li><a href="../launch-email-sequence/">Launch Email Sequence</a></li><li><a href="../lead-magnet-planner/">Lead Magnet Planner</a></li><li><a href="../list-hygiene-sunset-policy/">List Hygiene and Sunset Policy</a></li><li><a href="../list-segmentation-plan/">List Segmentation Plan</a></li><li><a href="../newsletter-issue-planner/">Newsletter Issue Planner</a></li><li><a href="../pre-send-qa-checklist/">Pre-Send QA Checklist</a></li><li><a href="../re-engagement-campaign/">Re-engagement Campaign</a></li><li><a href="../sender-authentication-setup/">Sender Authentication Setup</a></li><li><a href="../signup-form-opt-in/">Signup Form and Opt-In Flow</a></li><li><a href="../subject-line-writer/">Subject Line and Preview Text Writer</a></li><li><a href="../welcome-sequence-writer/">Welcome Sequence Writer</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

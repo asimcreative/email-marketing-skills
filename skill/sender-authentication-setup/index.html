@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sender Authentication Setup: free agent skill | Email Marketing Skills</title>
+<meta name="description" content="Sets up and checks SPF, DKIM and DMARC for a domain that sends marketing email, including multiple senders, the SPF lookup limit, alignment, a staged DMARC...">
+<meta name="author" content="Muhammad Asim Saleem">
+<link rel="canonical" href="https://asimcreative.github.io/email-marketing-skills/skill/sender-authentication-setup/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Email Marketing Skills">
+<meta property="og:title" content="Sender Authentication Setup: free agent skill | Email Marketing Skills">
+<meta property="og:description" content="Sets up and checks SPF, DKIM and DMARC for a domain that sends marketing email, including multiple senders, the SPF lookup limit, alignment, a staged DMARC policy and reading aggregate reports. Use...">
+<meta property="og:url" content="https://asimcreative.github.io/email-marketing-skills/skill/sender-authentication-setup/">
+<meta property="og:image" content="https://asimcreative.github.io/email-marketing-skills/social.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Email Marketing Skills: 17 free agent skills">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://asimcreative.github.io/email-marketing-skills/social.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231d4a5c'/%3E%3Cpath d='M9 17l5 5 9-12' stroke='white' stroke-width='3.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="sitemap" type="application/xml" href="https://asimcreative.github.io/email-marketing-skills/sitemap.xml">
+<link rel="stylesheet" href="../../style.css">
+<script type="application/ld+json">[{"@context":"https://schema.org","@type":"TechArticle","headline":"Sender Authentication Setup","name":"Sender Authentication Setup","description":"Sets up and checks SPF, DKIM and DMARC for a domain that sends marketing email, including multiple senders, the SPF lookup limit, alignment, a staged DMARC policy and reading aggregate reports. Use when someone asks \"how do I set up SPF DKIM DMARC\", \"my email platform says domain not authenticated\", \"DMARC record\", \"SPF too many lookups\", \"emails failing authentication\", or must meet mailbox provider rules for bulk senders.","url":"https://asimcreative.github.io/email-marketing-skills/skill/sender-authentication-setup/","author":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"publisher":{"@type":"Person","name":"Muhammad Asim Saleem","url":"https://www.asimsaleem.dev"},"inLanguage":"en","license":"https://opensource.org/licenses/MIT","isAccessibleForFree":true,"keywords":"sender authentication setup, email-marketing, newsletter, email-deliverability, welcome-email, email-automation","isPartOf":{"@type":"CreativeWork","name":"Email Marketing Skills","url":"https://asimcreative.github.io/email-marketing-skills/"},"mainEntityOfPage":"https://asimcreative.github.io/email-marketing-skills/skill/sender-authentication-setup/"},{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Email Marketing Skills","item":"https://asimcreative.github.io/email-marketing-skills/"},{"@type":"ListItem","position":2,"name":"Sender Authentication Setup","item":"https://asimcreative.github.io/email-marketing-skills/skill/sender-authentication-setup/"}]}]</script>
+</head>
+<body>
+<header class="hero"><div class="wrap">
+<nav class="crumbs" aria-label="Breadcrumb"><a href="../../">Email Marketing Skills</a> / Sender Authentication Setup</nav>
+<h1>Sender Authentication Setup</h1>
+<p>Sets up and checks SPF, DKIM and DMARC for a domain that sends marketing email, including multiple senders, the SPF lookup limit, alignment, a staged DMARC policy and reading aggregate reports. Use when someone asks &quot;how do I set up SPF DKIM DMARC&quot;, &quot;my email platform says domain not authenticated&quot;, &quot;DMARC record&quot;, &quot;SPF too many lookups&quot;, &quot;emails failing authentication&quot;, or must meet mailbox provider rules for bulk senders.</p>
+<div class="actions"><a class="btn" href="https://github.com/asimcreative/email-marketing-skills/blob/main/skills/sender-authentication-setup/SKILL.md">SKILL.md on GitHub</a><a class="btn ghost" href="../../">All 17 skills</a></div>
+</div></header>
+<main class="wrap">
+<p class="note" style="margin-top:24px"><strong>Note:</strong> These skills explain process, not law. Rules on email consent, anti-spam and personal data differ by country and change over time; check the official guidance where you and your subscribers are, and confirm anything uncertain with a qualified lawyer.</p>
+<div class="layout">
+<article class="skill">
+<p>Mailbox providers need proof that mail claiming to come from a domain was really sent with the owner's permission. SPF, DKIM and DMARC give that proof through DNS records. Large mailbox providers now expect them from bulk senders, and mail without them is more likely to be filtered or rejected. This skill plans the records, checks them and moves DMARC to enforcement safely. DNS changes can break all mail for a domain, so the agent prepares records and the user (or their DNS admin) applies them after review.</p>
+<h2 id="inventory-every-sender-first">Inventory every sender first</h2>
+<p>The common failure is authenticating the marketing platform and forgetting everything else. List every service that sends mail with the domain in the From address:</p>
+<ul><li>The mailbox provider for staff mail.</li><li>The email marketing platform.</li><li>The online store, booking system, helpdesk, invoicing tool, CRM.</li><li>Website contact forms and the web server itself.</li><li>Any agency or partner sending on the user's behalf.</li></ul>
+<p>For each, note the setup instructions the service publishes (its SPF include value, its DKIM records). Use the vendor's current documentation, not remembered values.</p>
+<p>Consider sending marketing mail from a subdomain (for example <code>news.example.com</code>). It keeps marketing reputation separate from staff mail and makes records easier to manage. Ask the user before deciding; it changes the From address readers see.</p>
+<h2 id="spf">SPF</h2>
+<p>SPF lists who may send for the domain, in one TXT record.</p>
+<pre><code class="language-text">example.com.  TXT  &quot;v=spf1 include:_spf.mailhost.example include:send.platform.example -all&quot;</code></pre>
+<ul><li>Only one SPF record per domain or subdomain. Two records means SPF fails. Merge them.</li><li>SPF allows at most 10 DNS lookups while evaluating. Each <code>include</code>, <code>a</code>, <code>mx</code> and <code>redirect</code> counts, including the lookups inside included records. Too many lookups makes SPF fail. Check with an SPF lookup tool and remove services no longer used.</li><li>End with <code>~all</code> (soft fail) while setting up, then <code>-all</code> once every sender is listed, if the user is confident in the inventory.</li><li>SPF checks the envelope sender (the bounce address), which many platforms set to their own domain. That is why DKIM matters more for alignment.</li></ul>
+<h2 id="dkim">DKIM</h2>
+<p>DKIM signs each message with a private key; the public key sits in DNS under a selector.</p>
+<ul><li>Turn on DKIM signing with the user's own domain in each sending service. Most give one or more CNAME or TXT records to add.</li><li>Use the key length the service recommends; 2048-bit keys are widely recommended where supported.</li><li>Each service gets its own selector, so they do not clash.</li><li>After adding records, send a test and read the message headers: look for <code>dkim=pass</code> with <code>header.d=</code> set to the user's domain (or a subdomain of it), not the platform's domain.</li></ul>
+<h2 id="dmarc">DMARC</h2>
+<p>DMARC tells receivers what to do when a message fails, and asks them to send reports. It passes only if SPF or DKIM passes <strong>and</strong> the domain that passed aligns with the From domain.</p>
+<p>Start in monitoring mode:</p>
+<pre><code class="language-text">_dmarc.example.com.  TXT  &quot;v=DMARC1; p=none; rua=mailto:dmarc-reports@example.com&quot;</code></pre>
+<p>Then tighten in stages, moving on only when reports show every real sender passing:</p>
+<div class="table"><table><thead><tr><th>Stage</th><th>Policy</th><th>Meaning</th></tr></thead><tbody><tr><td>1</td><td><code>p=none</code></td><td>Monitor only. Collect reports for a few weeks.</td></tr><tr><td>2</td><td><code>p=quarantine; pct=25</code> and upward</td><td>Some failing mail goes to spam.</td></tr><tr><td>3</td><td><code>p=quarantine</code></td><td>All failing mail goes to spam.</td></tr><tr><td>4</td><td><code>p=reject</code></td><td>Failing mail is refused. Strongest protection against spoofing.</td></tr></tbody></table></div>
+<ul><li>The <code>pct</code> tag for partial rollout is being replaced in the updated DMARC standard, and receivers treat it differently. If the user wants a partial step, check how their main providers handle it; otherwise move from <code>none</code> to <code>quarantine</code> once reports are clean.</li><li>Subdomains follow the main domain's policy unless an <code>sp=</code> tag sets their own. If marketing sends from a subdomain with its own DMARC record, that record applies to it. Check both when reading reports.</li><li>Aggregate reports (<code>rua</code>) arrive as XML files. A DMARC report reader or service turns them into a list of sending sources, volumes and pass rates.</li><li>Before each step, every legitimate source in the reports must pass with alignment. A source the user does not recognise may be a forgotten tool or someone spoofing the domain; find out which before enforcing.</li><li>If the reports mailbox is on another domain, that domain needs an authorisation record. Many report services explain this.</li></ul>
+<h2 id="mailbox-provider-requirements">Mailbox provider requirements</h2>
+<p>Large providers publish requirements for bulk senders, covering authentication, DMARC, one-click unsubscribe and low spam complaint rates. These rules change. Ask the user which providers dominate their list and have them read the current sender guidelines for each, rather than relying on numbers remembered from an older version.</p>
+<h2 id="check-the-result">Check the result</h2>
+<ul><li>&#9744; One SPF record per sending domain, under 10 lookups, every sender included.</li><li>&#9744; DKIM passes and aligns for each sending service (check real headers, not only the platform's green tick).</li><li>&#9744; DMARC record exists, reports arrive and are read.</li><li>&#9744; Test mail to the main providers shows SPF, DKIM and DMARC as pass in the headers.</li><li>&#9744; A plan and dates exist for moving DMARC towards enforcement.</li><li>&#9744; Unused services are removed from SPF and their DKIM keys deleted.</li></ul>
+<h2 id="before-changing-dns">Before changing DNS</h2>
+<p>Show the user the exact records to add, change or remove, the current records they replace, and what could break. Changes take effect as DNS caches expire, so plan them at a quiet time. The agent never edits DNS itself without the user's clear OK, and never moves DMARC to quarantine or reject without reviewing the reports with them first.</p>
+</article>
+<aside>
+<div class="box"><h2>Install this skill</h2><pre><code>npx skills add asimcreative/email-marketing-skills --skill sender-authentication-setup</code></pre><p>Or copy the <code>skills/sender-authentication-setup</code> folder into your agent's skills folder.</p></div>
+<div class="box"><h2>On this page</h2><ul><li><a href="#inventory-every-sender-first">Inventory every sender first</a></li><li><a href="#spf">SPF</a></li><li><a href="#dkim">DKIM</a></li><li><a href="#dmarc">DMARC</a></li><li><a href="#mailbox-provider-requirements">Mailbox provider requirements</a></li><li><a href="#check-the-result">Check the result</a></li><li><a href="#before-changing-dns">Before changing DNS</a></li></ul></div>
+<div class="box"><h2>More Email Marketing Skills</h2><ul><li><a href="../abandoned-cart-flow/">Abandoned Cart Flow</a></li><li><a href="../campaign-performance-report/">Campaign Performance Report</a></li><li><a href="../deliverability-troubleshooter/">Deliverability Troubleshooter</a></li><li><a href="../email-ab-test-plan/">Email A/B Test Plan</a></li><li><a href="../email-consent-compliance-check/">Email Consent and Compliance Check</a></li><li><a href="../launch-email-sequence/">Launch Email Sequence</a></li><li><a href="../lead-magnet-planner/">Lead Magnet Planner</a></li><li><a href="../list-hygiene-sunset-policy/">List Hygiene and Sunset Policy</a></li><li><a href="../list-segmentation-plan/">List Segmentation Plan</a></li><li><a href="../newsletter-issue-planner/">Newsletter Issue Planner</a></li><li><a href="../pre-send-qa-checklist/">Pre-Send QA Checklist</a></li><li><a href="../re-engagement-campaign/">Re-engagement Campaign</a></li><li><a href="../sending-platform-migration/">Sending Platform Migration</a></li><li><a href="../signup-form-opt-in/">Signup Form and Opt-In Flow</a></li><li><a href="../subject-line-writer/">Subject Line and Preview Text Writer</a></li><li><a href="../welcome-sequence-writer/">Welcome Sequence Writer</a></li></ul></div>
+</aside>
+</div>
+</main>
+<footer class="wrap">MIT license. Made by <a href="https://www.asimsaleem.dev">Muhammad Asim Saleem</a>. More: <a href="https://asimcreative.github.io/skills/">every agent skill in one list</a>, <a href="https://asimcreative.github.io/">all projects</a>.</footer>
+</body>
+</html>

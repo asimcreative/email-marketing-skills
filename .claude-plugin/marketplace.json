@@ -1,0 +1,16 @@
+{
+  "name": "email-marketing-skills",
+  "description": "People who want a list that asked to hear from them, emails that reach the inbox and reports they can act on. 17 skills.",
+  "owner": {
+    "name": "Muhammad Asim Saleem",
+    "url": "https://www.asimsaleem.dev"
+  },
+  "plugins": [
+    {
+      "name": "email-marketing-skills",
+      "source": "./",
+      "description": "People who want a list that asked to hear from them, emails that reach the inbox and reports they can act on. 17 skills.",
+      "category": "productivity"
+    }
+  ]
+}
