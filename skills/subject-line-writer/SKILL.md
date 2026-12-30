@@ -4,7 +4,7 @@ description: Writes and checks email subject lines and preview text that tell th
 license: MIT
 ---
 
-# Subject Line and Preview Text Writer
+# Email Subject Line and Preview Text Writer
 
 The inbox shows three things before anyone opens: the sender name, the subject line and the preview text. Together they answer one question for the reader: is this worth my time now? This skill writes those lines so the honest answer is yes. It does not trick people into opening, because opens bought with a misleading subject turn into unsubscribes and spam reports.
 

@@ -1,10 +1,10 @@
 ---
 name: deliverability-troubleshooter
-description: Finds out why marketing email is landing in spam, being blocked or bouncing, by checking authentication, sender reputation, complaint and bounce rates, list sources, sending patterns and content, then builds a recovery plan. Use when someone says "my emails go to spam", "open rate suddenly dropped", "emails not delivered to Gmail or Outlook", "high bounce rate", "blocked by a mailbox provider", "deliverability problem", or is about to restart sending after a long pause.
+description: Finds out why marketing email is landing in spam, being blocked or bouncing, by checking authentication, sender reputation, complaint and bounce rates, list sources, sending patterns and content, then builds a recovery plan. Use when someone says "why are my emails going to spam", "my emails go to junk", "open rate suddenly dropped", "emails not delivered to Gmail or Outlook", "high bounce rate", "blocked by a mailbox provider", "bad sender reputation", "deliverability problem", or is about to restart sending after a long pause.
 license: MIT
 ---
 
-# Deliverability Troubleshooter
+# Email Deliverability Troubleshooter: Why Emails Go to Spam
 
 Deliverability is whether mail reaches the inbox, not only whether the sending platform says "delivered". A message can be accepted by the receiving server and still go to spam. Mailbox providers decide mostly from the sender's reputation, authentication and how recipients react. This skill works through the causes from most to least common and turns the findings into a plan. The agent diagnoses and recommends; pausing campaigns, removing contacts or changing DNS needs the user's OK.
 
@@ -74,6 +74,8 @@ Write the plan as numbered steps with an owner and a date. A typical order:
 Do not promise a recovery time. Reputation recovers at the pace providers decide, and it depends on behaviour over many sends.
 
 ## Seed tests, used with care
+
+A promotions tab or folder is not spam. Mail filed there was delivered to the inbox area the provider uses for marketing; do not "fix" it with tricks that hurt trust.
 
 Sending to a set of test inboxes shows where mail lands for those inboxes. It is a hint, not a measure of the whole list, because providers personalise filtering per recipient. Combine it with the provider tools and campaign numbers.
 

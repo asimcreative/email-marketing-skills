@@ -1,7 +1,7 @@
 {
   "name": "email-marketing-skills",
   "version": "1.0.0",
-  "description": "People who want a list that asked to hear from them, emails that reach the inbox and reports they can act on. 17 skills.",
+  "description": "Email marketing: growing a list people asked to join, reaching the inbox, writing welcome, launch and cart emails, and reading campaign results. 17 skills.",
   "author": {
     "name": "Muhammad Asim Saleem",
     "url": "https://www.asimsaleem.dev"
@@ -16,7 +16,7 @@
     "codex",
     "skills",
     "email-marketing",
-    "newsletter",
-    "email-deliverability"
+    "email",
+    "newsletter"
   ]
 }

@@ -1,10 +1,10 @@
 ---
 name: sending-platform-migration
-description: Plans a move from one email marketing platform to another without losing subscribers, consent history, suppressions, automations or sender reputation, with a field map, a cut-over order, authentication on the new platform and a gradual warm-up. Use when someone says "switching email platforms", "migrate my list", "move subscribers to a new email tool", "export from one ESP and import to another", "new sending domain warm-up", or worries about deliverability after changing providers.
+description: Plans a move from one email marketing platform (ESP) to another without losing subscribers, consent history, suppressions, automations or sender reputation, with a field map, a cut-over order, authentication on the new platform and a gradual warm-up. Use when someone says "switching email platforms", "migrate my email list", "move subscribers to a new email tool", "export from one ESP and import to another", "change email service provider", "new sending domain warm-up", or worries about deliverability after changing providers.
 license: MIT
 ---
 
-# Sending Platform Migration
+# Email Marketing Platform Migration
 
 Changing email platforms looks like an export and an import. The real risks are quieter: unsubscribed people imported back as active, automations that silently stop, forms still posting to the old account, and a sudden full-volume send from a platform the mailbox providers have never seen the user send from. This skill plans the move as a project with a checklist and a rollback. The agent plans, maps and checks. Exports, imports, DNS edits, form changes and the first sends happen only with the user's approval at each step.
 
@@ -73,6 +73,7 @@ The schedule depends on list size, engagement and the platform. Agree on one wit
 - [ ] Authentication passes in real message headers from the new platform.
 - [ ] Images in templates are hosted in a place that will not disappear.
 - [ ] First sends show normal bounce and complaint rates.
+- [ ] After the old account is closed, its SPF include and DKIM records are removed from DNS, so a closed service cannot still send as the domain.
 
 ## Rollback
 

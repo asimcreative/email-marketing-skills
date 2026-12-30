@@ -1,28 +1,84 @@
 {
   "name": "email-marketing-skills",
   "title": "Email Marketing Skills",
-  "headline": "people who want a list that asked to hear from them, emails that reach the inbox and reports they can act on",
-  "description": "Agent skills for email marketing: lists, sequences, deliverability",
-  "intro": "Email Marketing Skills is a free, open-source collection of 17 agent skills for growing and running an email list: signup forms, welcome sequences, newsletters, deliverability, segmentation, list cleaning and campaign reports. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one email marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
+  "headline": "email marketing: growing a list people asked to join, reaching the inbox, writing welcome, launch and cart emails, and reading campaign results",
+  "description": "Email marketing agent skills: deliverability, newsletters, sequences",
+  "intro": "Email Marketing Skills is a free, open-source collection of 17 agent skills for email marketing: signup forms and double opt-in, welcome and launch sequences, abandoned cart emails, newsletters, subject lines, SPF, DKIM and DMARC setup, fixing emails that go to spam, list cleaning, segmentation, A/B tests and campaign reports. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one email marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.",
   "audience": "For small business owners, creators, newsletter writers and marketers who run their own email program, and for anyone who wants an agent to plan and check the work instead of guessing. You get skills that build a list from real consent, write welcome and launch sequences, set up SPF, DKIM and DMARC, find out why mail lands in spam, clean out inactive subscribers fairly, test changes with enough data to mean something and report results against your own history. The skills never send, schedule or delete anything without your OK, and they point you to official sources and a lawyer where consent and anti-spam law matter.",
   "notice": "These skills explain process, not law. Rules on email consent, anti-spam and personal data differ by country and change over time; check the official guidance where you and your subscribers are, and confirm anything uncertain with a qualified lawyer.",
   "accent": "#1d4a5c",
   "category": "productivity",
-  "topics": ["agent-skills", "ai-agents", "claude-code", "codex", "skills", "email-marketing", "newsletter", "email-deliverability", "welcome-email", "email-automation", "list-building", "segmentation", "spf", "dkim", "dmarc", "ab-testing", "abandoned-cart", "email-campaigns"],
+  "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "codex",
+    "skills",
+    "email-marketing",
+    "email",
+    "newsletter",
+    "email-deliverability",
+    "email-automation",
+    "marketing-automation",
+    "email-campaigns",
+    "list-building",
+    "segmentation",
+    "spf",
+    "dkim",
+    "dmarc",
+    "ab-testing",
+    "abandoned-cart"
+  ],
   "tryFirst": [
-    { "problem": "My emails have started going to spam.", "skill": "deliverability-troubleshooter" },
-    { "problem": "People sign up and then never open anything I send.", "skill": "welcome-sequence-writer" },
-    { "problem": "My email tool says my domain is not authenticated.", "skill": "sender-authentication-setup" },
-    { "problem": "Half my list has not clicked in a year. Should I delete them?", "skill": "list-hygiene-sunset-policy" },
-    { "problem": "I have the campaign numbers but don't know if it went well.", "skill": "campaign-performance-report" },
-    { "problem": "I'm about to send to the whole list and want to be sure nothing is broken.", "skill": "pre-send-qa-checklist" }
+    {
+      "problem": "My emails have started going to spam.",
+      "skill": "deliverability-troubleshooter"
+    },
+    {
+      "problem": "People sign up and then never open anything I send.",
+      "skill": "welcome-sequence-writer"
+    },
+    {
+      "problem": "My email tool says my domain is not authenticated.",
+      "skill": "sender-authentication-setup"
+    },
+    {
+      "problem": "Half my list has not clicked in a year. Should I delete them?",
+      "skill": "list-hygiene-sunset-policy"
+    },
+    {
+      "problem": "I have the campaign numbers but don't know if it went well.",
+      "skill": "campaign-performance-report"
+    },
+    {
+      "problem": "I'm about to send to the whole list and want to be sure nothing is broken.",
+      "skill": "pre-send-qa-checklist"
+    }
   ],
   "faq": [
-    { "q": "Why are my marketing emails going to spam?", "a": "The usual causes are missing or failing SPF, DKIM and DMARC, a list with old, bought or unconfirmed addresses, high complaint or bounce rates, and sudden jumps in volume. Mailbox providers judge mostly by sender reputation and how recipients react, so fixing the list and authentication matters more than changing words in the subject line." },
-    { "q": "Is open rate still a reliable email metric?", "a": "Not on its own. Some mail apps load messages and tracking pixels automatically for privacy, which counts as an open even if nobody read the email. Use clicks, replies, conversions and revenue as the main measures, and treat opens as a rough signal." },
-    { "q": "Should I use single or double opt-in?", "a": "Double opt-in grows the list more slowly but keeps out typos, fake addresses and bot signups, and it gives a timestamped record of consent. It is the safer choice for public forms and for lists that include people in places with strict consent rules." },
-    { "q": "Do I need SPF, DKIM and DMARC to send newsletters?", "a": "In practice, yes. Large mailbox providers publish requirements for bulk senders that include authentication and a DMARC record, and unauthenticated mail is more likely to be filtered. Check each provider's current sender guidelines, since the details change." },
-    { "q": "Should I delete inactive email subscribers?", "a": "Usually you suppress them rather than delete them, after a short re-engagement campaign gives them a chance to stay. Mailing people who never engage hurts inbox placement, while keeping a suppression record stops them being imported back by mistake." },
-    { "q": "Can I buy an email list for marketing?", "a": "It is a bad idea. In many countries, marketing email to people who never agreed to hear from you breaks anti-spam or privacy law, and bought lists often contain dead addresses and spam traps that damage your sender reputation. Grow the list through your own signup forms instead." }
+    {
+      "q": "Why are my marketing emails going to spam?",
+      "a": "The usual causes are missing or failing SPF, DKIM and DMARC, a list with old, bought or unconfirmed addresses, high complaint or bounce rates, and sudden jumps in volume. Mailbox providers judge mostly by sender reputation and how recipients react, so fixing the list and authentication matters more than changing words in the subject line."
+    },
+    {
+      "q": "What is a good email open rate?",
+      "a": "There is no single good number, because published averages differ by source, industry and year, and privacy features in some mail apps now count automatic opens. Compare each campaign with your own list's recent results for the same type of email, and judge success mainly by clicks, replies and sales."
+    },
+    {
+      "q": "Should I use single or double opt-in?",
+      "a": "Double opt-in grows the list more slowly but keeps out typos, fake addresses and bot signups, and it gives a timestamped record of consent. It is the safer choice for public forms and for lists that include people in places with strict consent rules."
+    },
+    {
+      "q": "Do I need SPF, DKIM and DMARC to send newsletters?",
+      "a": "In practice, yes. Large mailbox providers publish requirements for bulk senders that include authentication and a DMARC record, and unauthenticated mail is more likely to be filtered. Check each provider's current sender guidelines, since the details change."
+    },
+    {
+      "q": "Should I delete inactive email subscribers?",
+      "a": "Usually you suppress them rather than delete them, after a short re-engagement campaign gives them a chance to stay. Mailing people who never engage hurts inbox placement, while a suppression record stops them being imported back by mistake. Delete records when a deletion request or your data rules require it."
+    },
+    {
+      "q": "Can I buy an email list for marketing?",
+      "a": "It is a bad idea. In many countries, marketing email to people who never agreed to hear from you breaks anti-spam or privacy law, and bought lists often contain dead addresses and spam traps that damage your sender reputation. Grow the list through your own signup forms instead."
+    }
   ]
 }

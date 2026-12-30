@@ -4,7 +4,7 @@ description: Writes and applies a list hygiene routine and a sunset policy, cove
 license: MIT
 ---
 
-# List Hygiene and Sunset Policy
+# Email List Cleaning and Sunset Policy
 
 A big list that does not read costs money twice: the platform bills per contact, and silent subscribers teach mailbox providers that the sender's mail is not wanted. Hygiene removes addresses that cannot receive mail. A sunset policy stops mailing people who have stopped engaging, after giving them a fair chance to stay. The agent writes the policy and prepares the lists. Suppressing or deleting contacts happens only after the user reviews the numbers and agrees.
 
@@ -54,7 +54,7 @@ Why clicks, not opens: some mail apps load messages automatically for privacy, s
 
 ## Worked example (hypothetical numbers)
 
-A list of 20,000. Last 90 days: 7,000 clicked at least once. Of the other 13,000, 2,500 joined less than 90 days ago (still new), 1,200 bought something in the last year. That leaves 9,300 for re-engagement. Say 600 respond. 8,700 are suppressed. The list sent to drops to 11,300, and the share of each send that engages rises, which tends to help inbox placement. The user should see this breakdown before anything is suppressed.
+A list of 20,000. Last 90 days: 7,000 clicked at least once. Of the other 13,000, 2,500 joined less than 90 days ago (still new) and 1,200 bought something in the last year (in this example no one is in both groups; in real data, count the overlap once). That leaves 13,000 - 2,500 - 1,200 = 9,300 for re-engagement. Say 600 respond. 8,700 are suppressed. The list sent to drops to 20,000 - 8,700 = 11,300, and the share of each send that engages rises, which tends to help inbox placement. The user should see this breakdown before anything is suppressed.
 
 ## Check the result
 

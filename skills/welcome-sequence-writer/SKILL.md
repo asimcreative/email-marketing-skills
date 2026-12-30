@@ -4,7 +4,7 @@ description: Plans and drafts the automated emails a new subscriber gets in thei
 license: MIT
 ---
 
-# Welcome Sequence Writer
+# Welcome Email Sequence Writer
 
 The days right after signup are when a subscriber pays the most attention. A welcome sequence uses that window to deliver what was promised, show who the sender is, learn what the reader wants and, where the business needs it, make a first fair offer. The agent plans and writes the drafts. Turning the automation on is the user's step, after they approve every email.
 
@@ -42,7 +42,7 @@ Rules for the flow:
 - Open with the reader's situation, not with "Welcome to our community".
 - Keep most emails short enough to read on a phone in under two minutes.
 - Write as one person to one person. "You" more than "we".
-- Ask for a reply in email one. Replies are a strong signal to mailbox providers that the mail is wanted, and they tell the user what readers need.
+- Ask for a reply in email one. Replies tell the user what readers need, and replying people tend to keep the sender out of spam. Providers say engagement matters but do not publish exact weights, so do not promise more than that.
 - Every email carries the unsubscribe link and the sender's postal address if the law in the user's country requires it (see email-consent-compliance-check).
 
 ### Example of email 1, for a hypothetical bakery-supply newsletter

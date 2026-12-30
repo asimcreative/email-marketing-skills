@@ -1,6 +1,6 @@
-# Email Marketing Skills: 17 agent skills for people who want a list that asked to hear from them, emails that reach the inbox and reports they can act on
+# Email Marketing Skills: 17 agent skills for email marketing: growing a list people asked to join, reaching the inbox, writing welcome, launch and cart emails, and reading campaign results
 
-**Email Marketing Skills is a free, open-source collection of 17 agent skills for growing and running an email list: signup forms, welcome sequences, newsletters, deliverability, segmentation, list cleaning and campaign reports. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one email marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
+**Email Marketing Skills is a free, open-source collection of 17 agent skills for email marketing: signup forms and double opt-in, welcome and launch sequences, abandoned cart emails, newsletters, subject lines, SPF, DKIM and DMARC setup, fixing emails that go to spam, list cleaning, segmentation, A/B tests and campaign reports. Each skill is a SKILL.md file that teaches an agent the questions to ask, the order of work, the traps and the checks for one email marketing job. They use the open Agent Skills format, so they work in Claude Code, Codex, Cursor and other agents.**
 
 [![CI](https://github.com/asimcreative/email-marketing-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/email-marketing-skills/actions/workflows/ci.yml) [![Skills: 17](https://img.shields.io/badge/skills-17-0c6b4e.svg)](#all-17-skills) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
@@ -36,10 +36,10 @@ To install by hand, copy a folder from `skills/` into your agent's skills folder
 | Skill | What it does |
 | --- | --- |
 | [abandoned-cart-flow](skills/abandoned-cart-flow/SKILL.md) | Designs the automated reminder emails an online store sends when a known shopper leaves items in the cart or stops at checkout, covering who qualifies, consent, timing, contents, discount rules, exit conditions and how to measure the extra orders it really brings. |
-| [campaign-performance-report](skills/campaign-performance-report/SKILL.md) | Turns raw email campaign numbers into a short report a business owner can act on, with correct rate formulas, the caveat on open tracking, revenue and conversion from site analytics, comparisons against the list's own history, and two or three decisions for next time. |
+| [campaign-performance-report](skills/campaign-performance-report/SKILL.md) | Turns raw email campaign numbers into a short report a business owner can act on, with correct rate formulas, the caveats on open and bot-click tracking, revenue and conversion from site analytics, comparisons against the list's own history, and two or three decisions for next time. |
 | [deliverability-troubleshooter](skills/deliverability-troubleshooter/SKILL.md) | Finds out why marketing email is landing in spam, being blocked or bouncing, by checking authentication, sender reputation, complaint and bounce rates, list sources, sending patterns and content, then builds a recovery plan. |
 | [email-ab-test-plan](skills/email-ab-test-plan/SKILL.md) | Plans an email A/B test that can actually produce an answer, with one change, a metric tied to the goal, a sample size check, a fixed decision rule written in advance, and a log of results, and explains when a list is too small to test. |
-| [email-consent-compliance-check](skills/email-consent-compliance-check/SKILL.md) | Reviews an email program against the consent and anti-spam rules that apply where the sender and subscribers are, checking how consent was collected and recorded, sender identity, unsubscribe handling, footer details, purchased lists and data requests, and lists what to confirm with a lawyer. |
+| [email-consent-compliance-check](skills/email-consent-compliance-check/SKILL.md) | Reviews an email program against the consent and anti-spam rules that apply where the sender and subscribers are, such as GDPR, CAN-SPAM or CASL, checking how consent was collected and recorded, sender identity, unsubscribe handling, footer details, purchased lists and data requests, and lists what to confirm with a lawyer. |
 | [launch-email-sequence](skills/launch-email-sequence/SKILL.md) | Plans the emails around a product, course or service launch or a time-limited sale, from early interest and waitlist, through the open, the reminders and the honest close, with segments to include and exclude, frequency limits and a plan for the days after. |
 | [lead-magnet-planner](skills/lead-magnet-planner/SKILL.md) | Chooses and outlines a free offer that people trade their email for, such as a checklist, template, mini course or calculator, matched to what the list later sells or sends, and plans its delivery and follow-up. |
 | [list-hygiene-sunset-policy](skills/list-hygiene-sunset-policy/SKILL.md) | Writes and applies a list hygiene routine and a sunset policy, covering hard and soft bounces, role and typo addresses, long-inactive subscribers, when to stop mailing them and how to keep records, so the list stays healthy and the sender keeps a good reputation. |
@@ -47,8 +47,8 @@ To install by hand, copy a folder from `skills/` into your agent's skills folder
 | [newsletter-issue-planner](skills/newsletter-issue-planner/SKILL.md) | Plans and assembles one newsletter issue, from picking the lead story and sections to writing the intro, ordering links, placing a sponsor or offer, and the final read before scheduling, while keeping a steady format readers recognise. |
 | [pre-send-qa-checklist](skills/pre-send-qa-checklist/SKILL.md) | Runs a final quality check on a marketing email before it is scheduled, covering audience and suppression, sender details, links and tracking, personalisation fallbacks, rendering on phones and dark mode, images and alt text, plain-text version, footer and a test send. |
 | [re-engagement-campaign](skills/re-engagement-campaign/SKILL.md) | Plans and writes a short win-back campaign for subscribers who have stopped clicking, with an honest ask to stay, a preference option, a clear last email, and rules for who counts as back and who gets suppressed. |
-| [sender-authentication-setup](skills/sender-authentication-setup/SKILL.md) | Sets up and checks SPF, DKIM and DMARC for a domain that sends marketing email, including multiple senders, the SPF lookup limit, alignment, a staged DMARC policy and reading aggregate reports. |
-| [sending-platform-migration](skills/sending-platform-migration/SKILL.md) | Plans a move from one email marketing platform to another without losing subscribers, consent history, suppressions, automations or sender reputation, with a field map, a cut-over order, authentication on the new platform and a gradual warm-up. |
+| [sender-authentication-setup](skills/sender-authentication-setup/SKILL.md) | Sets up and checks SPF, DKIM and DMARC for a domain that sends marketing email, including multiple senders, the SPF 10-lookup limit, alignment, a custom bounce domain, a staged DMARC policy from none to reject, and reading aggregate reports. |
+| [sending-platform-migration](skills/sending-platform-migration/SKILL.md) | Plans a move from one email marketing platform (ESP) to another without losing subscribers, consent history, suppressions, automations or sender reputation, with a field map, a cut-over order, authentication on the new platform and a gradual warm-up. |
 | [signup-form-opt-in](skills/signup-form-opt-in/SKILL.md) | Plans and reviews email signup forms, where they sit on a site, what they ask, the consent wording, the confirmation step and the first message, so the list grows with people who asked to hear from you. |
 | [subject-line-writer](skills/subject-line-writer/SKILL.md) | Writes and checks email subject lines and preview text that tell the reader what is inside, fit on a phone screen, avoid spam-like patterns, and match the email body, then suggests which options are worth testing. |
 | [welcome-sequence-writer](skills/welcome-sequence-writer/SKILL.md) | Plans and drafts the automated emails a new subscriber gets in their first days, from the instant welcome to the first gentle offer, with timing, goals per email, subject lines and exit rules. |
@@ -94,9 +94,9 @@ You can also name a skill yourself: "Use the deliverability-troubleshooter skill
 
 The usual causes are missing or failing SPF, DKIM and DMARC, a list with old, bought or unconfirmed addresses, high complaint or bounce rates, and sudden jumps in volume. Mailbox providers judge mostly by sender reputation and how recipients react, so fixing the list and authentication matters more than changing words in the subject line.
 
-### Is open rate still a reliable email metric?
+### What is a good email open rate?
 
-Not on its own. Some mail apps load messages and tracking pixels automatically for privacy, which counts as an open even if nobody read the email. Use clicks, replies, conversions and revenue as the main measures, and treat opens as a rough signal.
+There is no single good number, because published averages differ by source, industry and year, and privacy features in some mail apps now count automatic opens. Compare each campaign with your own list's recent results for the same type of email, and judge success mainly by clicks, replies and sales.
 
 ### Should I use single or double opt-in?
 
@@ -108,7 +108,7 @@ In practice, yes. Large mailbox providers publish requirements for bulk senders 
 
 ### Should I delete inactive email subscribers?
 
-Usually you suppress them rather than delete them, after a short re-engagement campaign gives them a chance to stay. Mailing people who never engage hurts inbox placement, while keeping a suppression record stops them being imported back by mistake.
+Usually you suppress them rather than delete them, after a short re-engagement campaign gives them a chance to stay. Mailing people who never engage hurts inbox placement, while a suppression record stops them being imported back by mistake. Delete records when a deletion request or your data rules require it.
 
 ### Can I buy an email list for marketing?
 

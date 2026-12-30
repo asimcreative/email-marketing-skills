@@ -1,10 +1,10 @@
 ---
 name: campaign-performance-report
-description: Turns raw email campaign numbers into a short report a business owner can act on, with correct rate formulas, the caveat on open tracking, revenue and conversion from site analytics, comparisons against the list's own history, and two or three decisions for next time. Use when someone asks "how did my email campaign do", "email marketing report", "what is a good open rate", "click-through vs click-to-open", "monthly email report", or pastes a campaign export and wants it explained.
+description: Turns raw email campaign numbers into a short report a business owner can act on, with correct rate formulas, the caveats on open and bot-click tracking, revenue and conversion from site analytics, comparisons against the list's own history, and two or three decisions for next time. Use when someone asks "how did my email campaign do", "email marketing report", "email marketing metrics", "what is a good open rate", "click-through rate vs click-to-open", "monthly email report", or pastes a campaign export and wants it explained.
 license: MIT
 ---
 
-# Campaign Performance Report
+# Email Campaign Performance Report
 
 Email platforms show a dashboard full of percentages. A useful report picks the few numbers that answer "did this email do its job, and what do we change next time?" This skill defines each metric so everyone computes it the same way, compares results with the list's own past rather than with internet averages, and ends with decisions. The agent analyses data the user provides; it does not change campaigns or contact data.
 
@@ -48,6 +48,8 @@ Some mail apps fetch email content, including the tracking pixel, before or with
 - Subject line tests judged by opens can pick a false winner.
 
 Use clicks, conversions, replies and revenue as the main measures. Report opens as a rough signal and say why. Some platforms try to filter automatic opens; note whether the user's does.
+
+Clicks have a smaller version of the same problem: some corporate security filters open every link in a message to scan it, which records clicks nobody made. Signs are many clicks within seconds of delivery, or every link in one email clicked by the same contact. Ask whether the platform filters bot clicks, and exclude clicks on the unsubscribe link from the click rate.
 
 ## Compare with the right baseline
 

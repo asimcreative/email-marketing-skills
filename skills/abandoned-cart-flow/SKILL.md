@@ -4,7 +4,7 @@ description: Designs the automated reminder emails an online store sends when a 
 license: MIT
 ---
 
-# Abandoned Cart Flow
+# Abandoned Cart Email Flow
 
 Many shoppers add items and leave: they were comparing, got distracted, or hit a surprise at checkout. A cart reminder helps the ones who meant to come back. Done badly, it nags, trains people to wait for a discount, or emails people who never agreed to marketing. This skill sets up a flow that is helpful, lawful and measured honestly. The agent designs and drafts. Switching the flow on, and any discount code, needs the user's OK.
 
@@ -61,6 +61,7 @@ A discount in every first reminder teaches regular customers to abandon carts on
 The platform will report "recovered revenue" for every order placed after a reminder, including people who would have come back anyway.
 
 - If the platform allows, keep a small random holdout group that gets no reminder. Compare the order rate of the holdout with the group that got emails. The difference is the flow's real effect.
+- Worked example (hypothetical): over a month, 9,000 eligible carts got the flow and 630 became orders (7%). A random holdout of 1,000 carts got nothing and 50 became orders (5%). The platform reports 630 "recovered" orders, but the extra orders the flow caused are about 9,000 x (7% - 5%) = 180. With a holdout this small the 5% is uncertain, so run it for several months before trusting the gap.
 - Report per email: sent, clicks, orders, revenue, unsubscribes and complaints.
 - Watch discount cost: revenue from orders that used the cart code, and the margin given away.
 

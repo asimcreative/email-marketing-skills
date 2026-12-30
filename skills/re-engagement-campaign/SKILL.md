@@ -4,7 +4,7 @@ description: Plans and writes a short win-back campaign for subscribers who have
 license: MIT
 ---
 
-# Re-engagement Campaign
+# Re-engagement Email Campaign for Inactive Subscribers
 
 People stop reading for ordinary reasons: the content drifted, the frequency was too high, they changed jobs, or the mail began landing in spam. A re-engagement campaign asks inactive subscribers one plain question: do you still want this? Those who say yes, by clicking, stay. Those who stay silent are removed from marketing sends. The goal is a smaller list that reads, not a trick to inflate numbers. The agent plans and writes; the user approves the segment and the send.
 
@@ -33,7 +33,7 @@ Preview: One click keeps you on the list. No click, no more emails.
 
 Hi,
 
-You have not opened or clicked our emails for a while, so we will stop sending them on 20 May, unless you tell us otherwise.
+It looks like our emails have not been useful to you for a while, so we will stop sending them on 20 May, unless you tell us otherwise.
 
 [Keep me subscribed]
 
@@ -42,7 +42,7 @@ If you would rather go, you do not need to do anything. No hard feelings, and yo
 Nadia at Example Studio
 ```
 
-Keep the tone kind. Guilt trips ("We are so sad you left us") and fake drama tend to cause complaints, which is the opposite of what this campaign needs.
+Do not tell people they "have not opened" anything: open tracking is unreliable, and some of them did read. Keep the tone kind. Guilt trips ("We are so sad you left us") and fake drama tend to cause complaints, which is the opposite of what this campaign needs.
 
 ## Rules for who counts as back
 

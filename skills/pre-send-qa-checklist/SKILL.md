@@ -4,7 +4,7 @@ description: Runs a final quality check on a marketing email before it is schedu
 license: MIT
 ---
 
-# Pre-Send QA Checklist
+# Email Pre-Send QA Checklist
 
 Once a campaign is sent it cannot be taken back. Every mistake reaches every inbox at once: a wrong segment, a broken link, "Hi {name}", a price that ended yesterday. This skill walks through the checks in the order that catches the costliest errors first. The agent checks and reports. It does not press send; the user does, after the agent's report is clean or the user accepts the open items.
 
