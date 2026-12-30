@@ -4,7 +4,7 @@ description: Plans an email A/B test that can actually produce an answer, with o
 license: MIT
 ---
 
-# Email A/B Test Plan
+# Email A/B Testing Plan and Sample Size Check
 
 Most email tests end with a "winner" that is just noise: a few extra clicks on one side of a small list. Then the team repeats the "lesson" for a year. This skill plans tests that can give a real answer, or tells the user honestly that their list is too small for this test and what to do instead. The agent plans and analyses. Setting up the test in the platform and sending it are the user's steps, or the agent's only with explicit approval.
 
@@ -43,15 +43,17 @@ Writing the rule first stops anyone from picking the metric that happened to loo
 
 ## Sample size check
 
-The detectable difference depends on the baseline rate and the list size. A rough rule for comparing two rates: to detect an absolute difference `d` between two versions with baseline rate `p`, each group needs very roughly
+The detectable difference depends on the baseline rate and the list size. A rough rule for comparing two rates: to detect an absolute difference `d` between two versions, with `p` the average of the two rates you expect, each group needs very roughly
 
 ```text
 n per group  ~  16 x p x (1 - p) / d^2
 ```
 
-This is a common approximation for about 80% power at the usual 5% significance level. It is a guide, not an exact calculation; an online sample size calculator for two proportions gives a closer figure.
+This is a common approximation for about 80% power at a two-sided 5% significance level. It is a guide, not an exact calculation; a sample size calculator for two proportions gives a closer figure.
 
-Worked example (hypothetical): baseline click rate 3% (p = 0.03). The user hopes to detect a rise to 3.6% (d = 0.006). n = 16 x 0.03 x 0.97 / 0.000036, about 12,900 per group, so about 25,800 recipients in total. A list of 4,000 cannot detect that difference in one send.
+Worked example (hypothetical): baseline click rate 3%. The user hopes to detect a rise to 3.6%, so d = 0.006 and p = (0.03 + 0.036) / 2 = 0.033. n = 16 x 0.033 x 0.967 / 0.000036, about 14,200 per group, so about 28,400 recipients in total. The exact two-proportion formula gives about 13,900 per group, close enough. A list of 4,000 cannot detect that difference in one send.
+
+Two traps that make this worse: comparing three or more versions, or judging several metrics and picking whichever looks best, raises the chance of a false winner. Keep one primary metric and two versions unless the list is very large.
 
 If the list is too small:
 
@@ -69,7 +71,16 @@ If the list is too small:
 
 ## Reading the result
 
-For each version give: recipients, conversions, rate, and the difference with a confidence interval. If the interval for the difference includes zero, the honest conclusion is "no clear difference at this sample size". Report it that way, even when one number looks bigger.
+For each version give: recipients, conversions, rate, and the difference with a confidence interval. A simple 95% interval for the difference between two rates is:
+
+```text
+SE   = sqrt( pA x (1 - pA) / nA  +  pB x (1 - pB) / nB )
+95%  = (pB - pA) +/- 1.96 x SE
+```
+
+Worked example (hypothetical): A had 300 clickers out of 10,000 (3.00%), B had 345 out of 10,000 (3.45%). Difference 0.45 points. SE = sqrt(0.03 x 0.97 / 10,000 + 0.0345 x 0.9655 / 10,000), about 0.0025, so the interval is 0.45 +/- 0.49 points, roughly -0.04 to +0.94 points. It includes zero.
+
+If the interval for the difference includes zero, as here, the honest conclusion is "no clear difference at this sample size". Report it that way, even when one number looks bigger. The approximation is fine for counts like these; with very few conversions on either side, use an exact test from a statistics tool instead.
 
 ## Keep a test log
 

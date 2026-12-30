@@ -1,10 +1,10 @@
 ---
 name: signup-form-opt-in
-description: Plans and reviews email signup forms, where they sit on a site, what they ask, the consent wording, the confirmation step and the first message, so the list grows with people who asked to hear from you. Use when someone asks "how do I grow my email list", "where should my signup form go", "should I use double opt-in", "popup or inline form", "what should the signup form say", or wants a review of an existing opt-in flow.
+description: Plans and reviews email signup forms, where they sit on a site, what they ask, the consent wording, the confirmation step and the first message, so the list grows with people who asked to hear from you. Use when someone asks "how do I grow my email list", "newsletter signup form", "where should my signup form go", "should I use double opt-in", "popup or inline form", "what should the signup form say", "fake signups on my form", or wants a review of an existing opt-in flow.
 license: MIT
 ---
 
-# Signup Form and Opt-In Flow
+# Email Signup Form and Double Opt-In Flow
 
 A list is only as good as the moment people joined it. This skill designs the path from "I saw a form" to "I am a confirmed subscriber who knows what is coming". It covers placement, fields, wording, consent, confirmation and the first email. The agent drafts and reviews. Any change to a live form or to the sending account happens only after the user says yes.
 

@@ -4,7 +4,7 @@ description: Designs a small set of useful segments for an email list from signu
 license: MIT
 ---
 
-# List Segmentation Plan
+# Email List Segmentation Plan
 
 Sending everything to everyone is simple, and it is the reason many lists slowly stop reading. Segmentation means choosing groups whose needs differ enough to deserve different emails. This skill builds a short, maintainable segment plan, not a maze of fifty tags nobody understands. The agent designs segments and rules; creating, merging or deleting segments and tags in the platform happens only after the user approves.
 

@@ -1,10 +1,10 @@
 ---
 name: email-consent-compliance-check
-description: Reviews an email program against the consent and anti-spam rules that apply where the sender and subscribers are, checking how consent was collected and recorded, sender identity, unsubscribe handling, footer details, purchased lists and data requests, and lists what to confirm with a lawyer. Use when someone asks "is my email marketing legal", "do I need consent to email customers", "anti-spam law", "can I buy an email list", "what must be in the email footer", "unsubscribe rules", or is starting to email people in a new country.
+description: Reviews an email program against the consent and anti-spam rules that apply where the sender and subscribers are, such as GDPR, CAN-SPAM or CASL, checking how consent was collected and recorded, sender identity, unsubscribe handling, footer details, purchased lists and data requests, and lists what to confirm with a lawyer. Use when someone asks "is my email marketing legal", "do I need consent to email customers", "GDPR email marketing", "CAN-SPAM rules", "can I buy an email list", "what must be in the email footer", "unsubscribe rules", or is starting to email people in a new country.
 license: MIT
 ---
 
-# Email Consent and Compliance Check
+# Email Marketing Consent and Anti-Spam Compliance Check
 
 Anti-spam and privacy laws decide who a business may email, what each email must contain and how fast an unsubscribe must take effect. The rules differ by country, sometimes by state, and they change. This skill does not give legal advice. It runs a structured review, flags gaps, and produces a list of questions for the user to confirm with the official regulator guidance or a lawyer. The agent never decides on its own that a list is safe to mail.
 

@@ -4,7 +4,7 @@ description: Plans the emails around a product, course or service launch or a ti
 license: MIT
 ---
 
-# Launch Email Sequence
+# Product Launch and Sale Email Sequence
 
 A launch is the time a list hears more from the sender than usual, about one thing, with a real start and end. It can bring a large share of a year's sales, and it can also cause a wave of unsubscribes if it is noisy or dishonest. This skill plans the whole run as one schedule so every email has a job and the list is still healthy afterwards. The agent plans and drafts. Scheduling, discount codes and any change to the store or checkout wait for the user's approval.
 

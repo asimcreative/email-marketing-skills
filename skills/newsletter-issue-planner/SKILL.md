@@ -4,7 +4,7 @@ description: Plans and assembles one newsletter issue, from picking the lead sto
 license: MIT
 ---
 
-# Newsletter Issue Planner
+# Newsletter Issue Planner and Writer
 
 A regular newsletter lives on habit. Readers open it because last week's issue was worth it and they know roughly what they will get. This skill builds one issue at a time inside a stable format: choose what goes in, cut what does not, write it tight, and check it before it is scheduled. The agent drafts; the user approves and schedules.
 

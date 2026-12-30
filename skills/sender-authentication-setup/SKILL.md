@@ -1,10 +1,10 @@
 ---
 name: sender-authentication-setup
-description: Sets up and checks SPF, DKIM and DMARC for a domain that sends marketing email, including multiple senders, the SPF lookup limit, alignment, a staged DMARC policy and reading aggregate reports. Use when someone asks "how do I set up SPF DKIM DMARC", "my email platform says domain not authenticated", "DMARC record", "SPF too many lookups", "emails failing authentication", or must meet mailbox provider rules for bulk senders.
+description: Sets up and checks SPF, DKIM and DMARC for a domain that sends marketing email, including multiple senders, the SPF 10-lookup limit, alignment, a custom bounce domain, a staged DMARC policy from none to reject, and reading aggregate reports. Use when someone asks "how do I set up SPF DKIM DMARC", "my email platform says domain not authenticated", "DMARC record example", "SPF too many DNS lookups", "emails failing authentication", "bulk sender requirements for Gmail and Yahoo", or "should I move DMARC to reject".
 license: MIT
 ---
 
-# Sender Authentication Setup
+# SPF, DKIM and DMARC Setup for Email Senders
 
 Mailbox providers need proof that mail claiming to come from a domain was really sent with the owner's permission. SPF, DKIM and DMARC give that proof through DNS records. Large mailbox providers now expect them from bulk senders, and mail without them is more likely to be filtered or rejected. This skill plans the records, checks them and moves DMARC to enforcement safely. DNS changes can break all mail for a domain, so the agent prepares records and the user (or their DNS admin) applies them after review.
 
@@ -31,9 +31,9 @@ example.com.  TXT  "v=spf1 include:_spf.mailhost.example include:send.platform.e
 ```
 
 - Only one SPF record per domain or subdomain. Two records means SPF fails. Merge them.
-- SPF allows at most 10 DNS lookups while evaluating. Each `include`, `a`, `mx` and `redirect` counts, including the lookups inside included records. Too many lookups makes SPF fail. Check with an SPF lookup tool and remove services no longer used.
+- SPF allows at most 10 DNS lookups while evaluating. Each `include`, `a`, `mx`, `ptr`, `exists` and `redirect` counts, including the lookups inside included records; `ip4` and `ip6` do not. Too many lookups gives a permanent error, which receivers treat as a fail. Lookups that return nothing also count against a small separate limit, so remove includes for services no longer used. Avoid `ptr`, which the SPF standard discourages. Check the result with an SPF lookup tool.
 - End with `~all` (soft fail) while setting up, then `-all` once every sender is listed, if the user is confident in the inventory.
-- SPF checks the envelope sender (the bounce address), which many platforms set to their own domain. That is why DKIM matters more for alignment.
+- SPF checks the envelope sender (the bounce address, also called Return-Path), which many platforms set to their own domain. Then SPF can pass but not align with the From domain. Some platforms let the user set a custom bounce domain (for example `bounce.example.com`) so SPF aligns too; otherwise DKIM is what carries DMARC alignment.
 
 ## DKIM
 
@@ -46,7 +46,7 @@ DKIM signs each message with a private key; the public key sits in DNS under a s
 
 ## DMARC
 
-DMARC tells receivers what to do when a message fails, and asks them to send reports. It passes only if SPF or DKIM passes **and** the domain that passed aligns with the From domain.
+DMARC tells receivers what to do when a message fails, and asks them to send reports. It passes only if SPF or DKIM passes **and** the domain that passed aligns with the From domain. Alignment is relaxed by default: `news.example.com` aligns with `example.com` because they share the same organisational domain. Strict alignment (`adkim=s`, `aspf=s`) needs an exact match; leave the default unless there is a reason.
 
 Start in monitoring mode:
 
@@ -84,4 +84,4 @@ Large providers publish requirements for bulk senders, covering authentication, 
 
 ## Before changing DNS
 
-Show the user the exact records to add, change or remove, the current records they replace, and what could break. Changes take effect as DNS caches expire, so plan them at a quiet time. The agent never edits DNS itself without the user's clear OK, and never moves DMARC to quarantine or reject without reviewing the reports with them first.
+Show the user the exact records to add, change or remove, the current records they replace, and what could break. Changes take effect as DNS caches expire (each record has a TTL), so plan them at a quiet time, and lower the TTL a day ahead if quick rollback may be needed. Keep a copy of the old values so the change can be undone. The agent never edits DNS itself without the user's clear OK, and never moves DMARC to quarantine or reject without reviewing the reports with them first.

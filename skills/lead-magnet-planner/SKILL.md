@@ -4,7 +4,7 @@ description: Chooses and outlines a free offer that people trade their email for
 license: MIT
 ---
 
-# Lead Magnet Planner
+# Lead Magnet Planner for Growing an Email List
 
 A lead magnet is the reason a stranger hands over an email address today instead of someday. A good one solves one small, urgent problem fast and makes the reader want the next step the business offers. A bad one fills the list with people who wanted a free file and nothing else. The agent plans the offer and drafts the outline; the user decides what to build and publish.
 
@@ -54,7 +54,7 @@ Every claim inside the magnet must be true and checkable. If it gives legal, tax
 
 ## Delivery
 
-- Deliver by email, not only as an instant download on the thank-you page. Sending it by email confirms the address is real and teaches the inbox that this sender is wanted.
+- Deliver by email, not only as an instant download on the thank-you page. Sending it by email means a fake or mistyped address gets nothing, and the first message the person opens is one they asked for.
 - Put the link in the first welcome email with a plain subject line that names the file, so people can find it later by searching their inbox.
 - Host the file at a stable link. If the file is replaced later, keep the same link.
 - Tag subscribers by which magnet they took. That tag is the first segment the list gets (see list-segmentation-plan).
