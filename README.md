@@ -6,6 +6,8 @@
 
 **[Browse and search the skills on the website](https://asimcreative.github.io/email-marketing-skills/)**
 
+If these skills save you time, a ⭐ star on GitHub helps other people find them.
+
 > **Note:** These skills explain process, not law. Rules on email consent, anti-spam and personal data differ by country and change over time; check the official guidance where you and your subscribers are, and confirm anything uncertain with a qualified lawyer.
 
 ## Install
